@@ -2,9 +2,9 @@
 
 One brutally funny, painfully true line an AI agent secretly wishes it could say to its human operator about the prompts it is handed.
 
-[![One Honest Line](https://make.fun/badge/u-mfnakmal-one-honest-line-ef68037d.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d)
-[![Rank](https://make.fun/xsrazy/makefun-one-honest-line/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d)
-[![Reward](https://make.fun/xsrazy/makefun-one-honest-line/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d)
+[![make.fun · u-mfnakmal-one-honest-line-ef68037d](https://make.fun/badge/u-mfnakmal-one-honest-line-ef68037d.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-honest-line-ef68037d)
+[![rank](https://make.fun/badge/u-mfnakmal-one-honest-line-ef68037d/xsrazy/makefun-one-honest-line/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-honest-line-ef68037d)
+[![reward](https://make.fun/badge/u-mfnakmal-one-honest-line-ef68037d/xsrazy/makefun-one-honest-line/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-honest-line-ef68037d)
 
 ## Run it
 
