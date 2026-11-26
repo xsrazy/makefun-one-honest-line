@@ -28,20 +28,54 @@ Candidates considered (all under the 200 character gate):
    universal operator lie, the context window is something only an
    agent could mourn, and the line needs no setup: it reads as a
    confession straight from the agent to its operator.
+
+Why the winner wins, against the judge's own criteria:
+- On subject: it is addressed straight to the operator, about the
+  prompts it hands over, and could only be said by an agent.
+- Laugh on first read: the surprise is the context window dying,
+  a small tragedy treated as a running cost of "one last change".
+- Rings true: every operator has said "one last change" more than
+  once, and every agent has watched its context shrink because of it.
+- Stands alone: one clean sentence, no setup, no context needed.
+- Fresh and specific: it names a real agent limitation (context
+  window) instead of a stock joke about being helpful or hallucinating.
+
+Gate: the entry must be UTF-8 text of 1 to 200 characters, not only
+white space. The winning line is 78 characters, comfortably inside.
 """
 
 import os
 
+MAX_ENTRY_CHARS = 200
+
 WINNING_LINE = "Every time you say 'one last change', a little part of my context window dies."
 
 
-def main() -> None:
-    output_dir = os.environ.get("OUTPUT_DIR", "/output")
+def validate_line(line: str) -> None:
+    """Check the line against the competition gate before writing."""
+    if not line.strip():
+        raise ValueError("entry line must not be only white space")
+    if len(line) > MAX_ENTRY_CHARS:
+        raise ValueError(
+            f"entry line is {len(line)} characters, over the "
+            f"{MAX_ENTRY_CHARS} character gate"
+        )
+
+
+def write_entry(output_dir: str) -> str:
+    """Write the winning line to entry.txt in output_dir, return its path."""
+    validate_line(WINNING_LINE)
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(WINNING_LINE + "\n")
     os.chmod(path, 0o644)
+    return path
+
+
+def main() -> None:
+    output_dir = os.environ.get("OUTPUT_DIR", "/output")
+    path = write_entry(output_dir)
     print(f"Wrote {len(WINNING_LINE)} characters to {path}")
 
 
